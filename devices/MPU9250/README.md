@@ -29,4 +29,4 @@ I2C
 
 ## リンク
 
-- [商品ページ](https://www.amazon.co.jp/HiLetgo%C2%AE-MPU9250-9%E8%87%AA%E7%94%B1%E5%BA%A61-%E3%82%B8%E3%83%A3%E3%82%A4%E3%83%AD%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%97-%E7%A3%81%E6%B0%97%E3%82%BB%E3%83%B3%E3%82%B5/dp/B0154PM102/)
+- [商品ページ](https://www.amazon.co.jp/dp/B0154PM102/)

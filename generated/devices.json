@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-10-07T18:16:36.860Z",
+  "generatedAt": "2026-12-19T06:34:10.954Z",
   "platforms": {
     "platforms": {
       "pizero-esm": {
@@ -2324,6 +2324,50 @@
       }
     },
     {
+      "id": "GR-YM-227",
+      "directory": "devices/GR-YM-227",
+      "meta": {
+        "id": "GR-YM-227",
+        "model": "GR-YM-227",
+        "tag": "GPIO",
+        "category": "フォトインタラプタ",
+        "description": "フォトインタラプタモジュールです　TTギヤードモーター用スリット円盤セット品もあります",
+        "image": "https://raw.githubusercontent.com/chirimen-oh/chirimen.org/master/partsImgs/PhotoInterrupter.jpg",
+        "productUrl": "https://www.amazon.co.jp/dp/B084VP1GXS",
+        "examples": [
+          {
+            "platform": "pizero-esm",
+            "status": "primary",
+            "upstreamRepository": "chirimen-oh/chirimen.org",
+            "upstreamPath": "pizero/src/esm-examples/gpio-feedback-motor0",
+            "upstreamPathUrl": "https://github.com/chirimen-oh/chirimen.org/tree/master/pizero/src/esm-examples/gpio-feedback-motor0",
+            "circuitUrl": "https://github.com/chirimen-oh/chirimen.org/blob/master/pizero/src/esm-examples/gpio-feedback-motor0/schematic.png",
+            "driver": "none",
+            "verified": false,
+            "platformLabel": "Pi Zero / Raspberry Pi (ESM)"
+          }
+        ],
+        "circuit": null,
+        "datasheet": null,
+        "reference": null,
+        "packages": [
+          "@chirimen/gpio-feedback-motor0"
+        ],
+        "platform": "pizero-esm",
+        "status": "primary",
+        "verified": false
+      },
+      "readme": {
+        "path": "devices/GR-YM-227/README.md",
+        "frontmatter": {
+          "title": "GR-YM-227",
+          "model": "GR-YM-227",
+          "category": "フォトインタラプタ",
+          "description": "フォトインタラプタモジュールです　TTギヤードモーター用スリット円盤セット品もあります"
+        }
+      }
+    },
+    {
       "id": "grove",
       "directory": "devices/grove",
       "meta": {
@@ -3510,7 +3554,7 @@
         "category": "DCモータ 正逆転コントローラ",
         "description": "L9110を使用したDCモータコントローラです",
         "image": "https://raw.githubusercontent.com/chirimen-oh/chirimen.org/master/partsImgs/L9110S.jpeg",
-        "productUrl": "https://www.amazon.co.jp/HiLetgo-L9110S-H%E3%83%96%E3%83%AA%E3%83%83%E3%82%B8-%E3%83%A2%E3%83%BC%E3%82%BF%E3%83%89%E3%83%A9%E3%82%A4%E3%83%96-%E3%82%B3%E3%83%B3%E3%83%88%E3%83%AD%E3%83%BC%E3%83%A9%E3%83%9C%E3%83%BC%E3%83%89/dp/B011DT3OAY",
+        "productUrl": "https://www.amazon.co.jp/dp/B011DT3OAY",
         "examples": [
           {
             "platform": "microbit-driver",
@@ -4313,7 +4357,7 @@
         "category": "3軸加速度+ジャイロ+磁気 複合センサ",
         "description": "3軸の加速度、ジャイロのほか、磁気も測定可能な複合センサです",
         "image": "https://raw.githubusercontent.com/chirimen-oh/chirimen.org/master/partsImgs/MPU9250_.jpg",
-        "productUrl": "https://www.amazon.co.jp/HiLetgo%C2%AE-MPU9250-9%E8%87%AA%E7%94%B1%E5%BA%A61-%E3%82%B8%E3%83%A3%E3%82%A4%E3%83%AD%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%97-%E7%A3%81%E6%B0%97%E3%82%BB%E3%83%B3%E3%82%B5/dp/B0154PM102/",
+        "productUrl": "https://www.amazon.co.jp/dp/B0154PM102/",
         "examples": [
           {
             "platform": "legacy-gc-i2c",
@@ -4385,9 +4429,9 @@
             "platform": "pizero-esm",
             "status": "primary",
             "upstreamRepository": "chirimen-oh/chirimen.org",
-            "upstreamPath": "pizero/src/esm-examples/gpio-2",
-            "upstreamPathUrl": "https://github.com/chirimen-oh/chirimen.org/tree/master/pizero/src/esm-examples/gpio-2",
-            "circuitUrl": "https://github.com/chirimen-oh/chirimen.org/blob/master/pizero/src/esm-examples/gpio-2/schematic.png",
+            "upstreamPath": "pizero/src/esm-examples/n20",
+            "upstreamPathUrl": "https://github.com/chirimen-oh/chirimen.org/tree/master/pizero/src/esm-examples/n20",
+            "circuitUrl": "https://github.com/chirimen-oh/chirimen.org/blob/master/pizero/src/esm-examples/n20/schematic.png",
             "driver": "none",
             "verified": false,
             "platformLabel": "Pi Zero / Raspberry Pi (ESM)"
@@ -4397,7 +4441,7 @@
         "datasheet": "https://akizukidenshi.com/download/ds/mercurymotor/MG1012-0669-150L.pdf",
         "reference": null,
         "packages": [
-          "@chirimen/gpio-2"
+          "@chirimen/n20"
         ],
         "platform": "pizero-esm",
         "status": "primary",
@@ -5917,6 +5961,50 @@
           "model": "TSR-3386",
           "category": "可変抵抗",
           "description": "抵抗値を変化させられる抵抗です"
+        }
+      }
+    },
+    {
+      "id": "tt",
+      "directory": "devices/tt",
+      "meta": {
+        "id": "tt",
+        "model": "TTギヤードモーター",
+        "tag": "Actuator",
+        "category": "ギヤードモータ",
+        "description": "小型のギヤードモータです",
+        "image": "https://raw.githubusercontent.com/chirimen-oh/chirimen.org/master/partsImgs/GearedMotorY.jpg",
+        "productUrl": "https://www.amazon.co.jp/dp/B0GYWLLFTR",
+        "examples": [
+          {
+            "platform": "pizero-esm",
+            "status": "primary",
+            "upstreamRepository": "chirimen-oh/chirimen.org",
+            "upstreamPath": "pizero/src/esm-examples/gpio-feedback-motor0",
+            "upstreamPathUrl": "https://github.com/chirimen-oh/chirimen.org/tree/master/pizero/src/esm-examples/gpio-feedback-motor0",
+            "circuitUrl": "https://github.com/chirimen-oh/chirimen.org/blob/master/pizero/src/esm-examples/gpio-feedback-motor0/schematic.png",
+            "driver": "none",
+            "verified": false,
+            "platformLabel": "Pi Zero / Raspberry Pi (ESM)"
+          }
+        ],
+        "circuit": null,
+        "datasheet": null,
+        "reference": null,
+        "packages": [
+          "@chirimen/gpio-feedback-motor0"
+        ],
+        "platform": "pizero-esm",
+        "status": "primary",
+        "verified": false
+      },
+      "readme": {
+        "path": "devices/tt/README.md",
+        "frontmatter": {
+          "title": "TTギヤードモーター",
+          "model": "TTギヤードモーター",
+          "category": "ギヤードモータ",
+          "description": "小型のギヤードモータです"
         }
       }
     },

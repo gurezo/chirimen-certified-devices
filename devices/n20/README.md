@@ -15,11 +15,11 @@ Actuator
 
 ## 使用パッケージ
 
-- `@chirimen/gpio-2`
+- `@chirimen/n20`
 
 ## Example
 
-- **Pi Zero / Raspberry Pi (ESM)** (primary): [pizero/src/esm-examples/gpio-2](https://github.com/chirimen-oh/chirimen.org/tree/master/pizero/src/esm-examples/gpio-2)
+- **Pi Zero / Raspberry Pi (ESM)** (primary): [pizero/src/esm-examples/n20](https://github.com/chirimen-oh/chirimen.org/tree/master/pizero/src/esm-examples/n20)
 
 ## 画像
 

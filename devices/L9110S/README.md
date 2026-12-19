@@ -28,6 +28,6 @@ GPIO
 
 ## リンク
 
-- [商品ページ](https://www.amazon.co.jp/HiLetgo-L9110S-H%E3%83%96%E3%83%AA%E3%83%83%E3%82%B8-%E3%83%A2%E3%83%BC%E3%82%BF%E3%83%89%E3%83%A9%E3%82%A4%E3%83%96-%E3%82%B3%E3%83%B3%E3%83%88%E3%83%AD%E3%83%BC%E3%83%A9%E3%83%9C%E3%83%BC%E3%83%89/dp/B011DT3OAY)
+- [商品ページ](https://www.amazon.co.jp/dp/B011DT3OAY)
 
 - [データシート](https://www.elecrow.com/download/datasheet-l9110.pdf)

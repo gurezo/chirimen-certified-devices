@@ -1,0 +1,24 @@
+id: GR-YM-227
+model: GR-YM-227
+tag: GPIO
+category: フォトインタラプタ
+description: フォトインタラプタモジュールです　TTギヤードモーター用スリット円盤セット品もあります
+image: https://raw.githubusercontent.com/chirimen-oh/chirimen.org/master/partsImgs/PhotoInterrupter.jpg
+productUrl: https://www.amazon.co.jp/dp/B084VP1GXS
+examples:
+  - platform: pizero-esm
+    status: primary
+    upstreamRepository: chirimen-oh/chirimen.org
+    upstreamPath: pizero/src/esm-examples/gpio-feedback-motor0
+    upstreamPathUrl: https://github.com/chirimen-oh/chirimen.org/tree/master/pizero/src/esm-examples/gpio-feedback-motor0
+    circuitUrl: https://github.com/chirimen-oh/chirimen.org/blob/master/pizero/src/esm-examples/gpio-feedback-motor0/schematic.png
+    driver: none
+    verified: false
+circuit: null
+datasheet: null
+reference: null
+packages:
+  - "@chirimen/gpio-feedback-motor0"
+platform: pizero-esm
+status: primary
+verified: false
